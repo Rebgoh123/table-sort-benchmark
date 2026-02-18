@@ -53,7 +53,7 @@ export function Diagram() {
         <div className="diagram-column">
           <div className="diagram-column-label">Way 1: Data array</div>
           <div className="diagram-array diagram-array-way1">
-            {(isAfter ? SORTED_DATA : DIAGRAM_DATA).map((row, i) => (
+            {(isAfter ? SORTED_DATA : DIAGRAM_DATA).map((row) => (
               <div
                 key={`${row.name}-${row.score}`}
                 className="diagram-cell diagram-cell-data"

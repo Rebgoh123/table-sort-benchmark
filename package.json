@@ -8,7 +8,7 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "benchmark": "node scripts/run-benchmarks.mjs",
-    "deploy": "pnpm run build && gh-pages -d dist"
+    "gh-pages": "pnpm run build && node node_modules/gh-pages/bin/gh-pages.js -d dist"
   },
   "dependencies": {
     "react": "^18.2.0",

@@ -6,7 +6,7 @@ Compare two ways to sort a table, using a **game leaderboard** as the example. *
 
 ## The example: a game leaderboard
 
-Imagine a high-score table: **Player**, **Score**, **Games played**. Alex has 1250 points and 12 games; Sam has 890 and 8; etc. When you click “Sort by score,” you’re only changing *the order you show them* (e.g. highest first). Same people, same numbers — just a different order on the screen.
+Imagine a high-score table: **Player**, **Score**, **Games played**. Alex has 1250 points and 12 games; Sam has 890 and 8; etc. When you click “Sort by score,” you’re only changing _the order you show them_ (e.g. highest first). Same people, same numbers — just a different order on the screen.
 
 **Two ways to do it**
 
@@ -47,22 +47,12 @@ Open the app and click **Run benchmarks**. The page includes:
 pnpm run benchmark
 ```
 
-## Deploy to GitHub Pages
+## Publish to GitHub Pages
 
-1. Create a new repo on GitHub named `table-sort-benchmark` (empty, no README).
-2. Push your code (see below).
-3. Run:
+From the project root (and with the repo pushed to GitHub):
 
 ```bash
-pnpm run deploy
+pnpm run gh-pages
 ```
 
-The site will be at `https://<your-username>.github.io/table-sort-benchmark/`.
-
-## Scripts
-
-- `pnpm dev` — Dev server
-- `pnpm build` — Production build
-- `pnpm preview` — Preview build
-- `pnpm benchmark` — Node CLI benchmark (DataReorder vs IndexBased sort only)
-- `pnpm deploy` — Build and publish `dist` to GitHub Pages (gh-pages branch)
+Builds the app and pushes `dist` to the `gh-pages` branch. Site: `https://<username>.github.io/table-sort-benchmark/`.
